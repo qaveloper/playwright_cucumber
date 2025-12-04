@@ -1,0 +1,22 @@
+{
+  "name": "cucumber001",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "cucumber": "cucumber-js --require steps/**/*.ts --require-module ts-node/register features/**/*.feature"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2"
+  },
+  "dependencies": {
+    "playwright": "^1.56.1",
+    "@cucumber/cucumber": "^12.2.0"
+  }
+}
